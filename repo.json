@@ -1,0 +1,57 @@
+{
+  "repo": "HP-ZBook-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "HP ZBook",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for HP ZBook (5 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "hp",
+    "zbook"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/HP/ZBook/14u 15u G5",
+      "slug": "hp-zbook-14u-15u-g5-efi",
+      "title_en": "HP ZBook 14u 15u G5",
+      "folder": "HP-ZBook-14u-15u-G5",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/HP/ZBook/15 17 G1",
+      "slug": "hp-zbook-15-17-g1-efi",
+      "title_en": "HP ZBook 15 17 G1",
+      "folder": "HP-ZBook-15-17-G1",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/HP/ZBook/Studio G3-15 17 G3",
+      "slug": "hp-zbook-studio-15-17-g3-efi",
+      "title_en": "HP ZBook Studio G3-15 17 G3",
+      "folder": "HP-ZBook-Studio-G3-15-17-G3",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/HP/ZBook/Studio G4-15 17 G4",
+      "slug": "hp-zbook-studio-15-17-g4-efi",
+      "title_en": "HP ZBook Studio G4-15 17 G4",
+      "folder": "HP-ZBook-Studio-G4-15-17-G4",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/HP/ZBook/Studio G5-15 17 G5",
+      "slug": "hp-zbook-studio-15-17-g5-efi",
+      "title_en": "HP ZBook Studio G5-15 17 G5",
+      "folder": "HP-ZBook-Studio-G5-15-17-G5",
+      "version": "1.0.8"
+    }
+  ]
+}

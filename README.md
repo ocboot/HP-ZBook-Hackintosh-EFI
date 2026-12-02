@@ -17,11 +17,11 @@
 
 ## Supported Models
 
-- **HP ZBook 14u 15u G5** — [EFI Download](https://github.com/ocboot/HP-ZBook-Hackintosh-EFI/releases/download/latest/HP-ZBook-14u-15u-G5-EFI.7z) · [Details](https://ocboot.com/hp-zbook-14u-15u-g5-efi/)
-- **HP ZBook 15 17 G1** — [EFI Download](https://github.com/ocboot/HP-ZBook-Hackintosh-EFI/releases/download/latest/HP-ZBook-15-17-G1-EFI.7z) · [Details](https://ocboot.com/hp-zbook-15-17-g1-efi/)
-- **HP ZBook Studio G3-15 17 G3** — [EFI Download](https://github.com/ocboot/HP-ZBook-Hackintosh-EFI/releases/download/latest/HP-ZBook-Studio-G3-15-17-G3-EFI.7z) · [Details](https://ocboot.com/hp-zbook-studio-15-17-g3-efi/)
-- **HP ZBook Studio G4-15 17 G4** — [EFI Download](https://github.com/ocboot/HP-ZBook-Hackintosh-EFI/releases/download/latest/HP-ZBook-Studio-G4-15-17-G4-EFI.7z) · [Details](https://ocboot.com/hp-zbook-studio-15-17-g4-efi/)
-- **HP ZBook Studio G5-15 17 G5** — [EFI Download](https://github.com/ocboot/HP-ZBook-Hackintosh-EFI/releases/download/latest/HP-ZBook-Studio-G5-15-17-G5-EFI.7z) · [Details](https://ocboot.com/hp-zbook-studio-15-17-g5-efi/)
+- **HP ZBook 14u 15u G5** — [EFI Download](https://github.com/ocboot/HP-ZBook-Hackintosh-EFI/releases/download/latest/HP-ZBook-14u-15u-G5-EFI.7z) · [Details](https://ocboot.com/hp-zbook-14u-15u-g5-hackintosh-efi/)
+- **HP ZBook 15 17 G1** — [EFI Download](https://github.com/ocboot/HP-ZBook-Hackintosh-EFI/releases/download/latest/HP-ZBook-15-17-G1-EFI.7z) · [Details](https://ocboot.com/hp-zbook-15-17-g1-hackintosh-efi/)
+- **HP ZBook Studio G3-15 17 G3** — [EFI Download](https://github.com/ocboot/HP-ZBook-Hackintosh-EFI/releases/download/latest/HP-ZBook-Studio-G3-15-17-G3-EFI.7z) · [Details](https://ocboot.com/hp-zbook-studio-15-17-g3-hackintosh-efi/)
+- **HP ZBook Studio G4-15 17 G4** — [EFI Download](https://github.com/ocboot/HP-ZBook-Hackintosh-EFI/releases/download/latest/HP-ZBook-Studio-G4-15-17-G4-EFI.7z) · [Details](https://ocboot.com/hp-zbook-studio-15-17-g4-hackintosh-efi/)
+- **HP ZBook Studio G5-15 17 G5** — [EFI Download](https://github.com/ocboot/HP-ZBook-Hackintosh-EFI/releases/download/latest/HP-ZBook-Studio-G5-15-17-G5-EFI.7z) · [Details](https://ocboot.com/hp-zbook-studio-15-17-g5-hackintosh-efi/)
 
 ## Installation Guide
 
